@@ -32,48 +32,48 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-02 by Bank of Mongolia — 38 rates. Updated 2026-12-03.</summary>
+<summary>Table as text: published 2026-12-03 by Bank of Mongolia — 38 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MNT | reference | 983.34 |
-| AUD | MNT | reference | 2395.51 |
-| BGN | MNT | reference | 2169.07 |
-| CAD | MNT | reference | 2532.7 |
-| CHF | MNT | reference | 4263.62 |
-| CNY | MNT | reference | 542.45 |
-| CZK | MNT | reference | 161.18 |
-| DKK | MNT | reference | 524.97 |
-| EGP | MNT | reference | 66.82 |
-| EUR | MNT | reference | 3923.35 |
-| GBP | MNT | reference | 4701.99 |
-| HKD | MNT | reference | 460.81 |
-| HUF | MNT | reference | 10.62 |
+| AED | MNT | reference | 983.88 |
+| AUD | MNT | reference | 2395.28 |
+| BGN | MNT | reference | 2170.34 |
+| CAD | MNT | reference | 2532.58 |
+| CHF | MNT | reference | 4241.58 |
+| CNY | MNT | reference | 542.48 |
+| CZK | MNT | reference | 160.69 |
+| DKK | MNT | reference | 523.08 |
+| EGP | MNT | reference | 67.01 |
+| EUR | MNT | reference | 3909.2 |
+| GBP | MNT | reference | 4688.84 |
+| HKD | MNT | reference | 461.21 |
+| HUF | MNT | reference | 10.61 |
 | IDR | MNT | reference | 0.2 |
-| INR | MNT | reference | 38.78 |
-| JPY | MNT | reference | 22.45 |
-| KPW | MNT | reference | 27.78 |
-| KRW | MNT | reference | 2.72 |
-| KWD | MNT | reference | 11674.48 |
-| KZT | MNT | reference | 7.95 |
-| MYR | MNT | reference | 867.21 |
-| NOK | MNT | reference | 368.48 |
-| NPR | MNT | reference | 24.24 |
-| NZD | MNT | reference | 1962.49 |
-| PLN | MNT | reference | 883.06 |
-| RUB | MNT | reference | 43.65 |
-| SEK | MNT | reference | 350.61 |
-| SGD | MNT | reference | 2791.61 |
-| THB | MNT | reference | 106.2 |
-| TRY | MNT | reference | 71 |
-| TWD | MNT | reference | 109.52 |
-| UAH | MNT | reference | 79.97 |
-| USD | MNT | reference | 3611.5 |
+| INR | MNT | reference | 38.83 |
+| JPY | MNT | reference | 22.47 |
+| KPW | MNT | reference | 27.8 |
+| KRW | MNT | reference | 2.73 |
+| KWD | MNT | reference | 11675.64 |
+| KZT | MNT | reference | 7.9 |
+| MYR | MNT | reference | 865.85 |
+| NOK | MNT | reference | 366.95 |
+| NPR | MNT | reference | 24.27 |
+| NZD | MNT | reference | 1951.71 |
+| PLN | MNT | reference | 882.44 |
+| RUB | MNT | reference | 43.57 |
+| SEK | MNT | reference | 348.85 |
+| SGD | MNT | reference | 2791.19 |
+| THB | MNT | reference | 106.47 |
+| TRY | MNT | reference | 71.01 |
+| TWD | MNT | reference | 109.58 |
+| UAH | MNT | reference | 79.65 |
+| USD | MNT | reference | 3613.61 |
 | VND | MNT | reference | 0.14 |
-| XAG | MNT | reference | 156973.85 |
-| XAU | MNT | reference | 13048295.33 |
-| XDR | MNT | reference | 4843.46 |
-| ZAR | MNT | reference | 207.03 |
+| XAG | MNT | reference | 165054.89 |
+| XAU | MNT | reference | 13240791.01 |
+| XDR | MNT | reference | 4835.38 |
+| ZAR | MNT | reference | 208.1 |
 
 </details>
 
